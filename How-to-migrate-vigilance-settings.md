@@ -14,5 +14,5 @@ i'm going to assume you're smart enough to know how to open your vigilance modul
 * ![image](https://github.com/DocilElm/Amaterasu/assets/65479309/5ebf3778-fc21-4b14-856c-c53d93fcd33b)
 * The code ``convertToJSON(instance.__proto__.__config_props__, instance.__proto__.__config_functions__, moduleName, false, "Doc")``
 * Do note that the last 2 params are not necessary but it is better to have them there otherwise it'll try to create a json file on every single one of your modules that uses vigilance
-* ! The "Doc" part is the module name that you want to convert the config from
+* ! The ``"Doc"`` part is the module name that you want to convert the config from
 * Now that you've done all of the steps you can ``/ct load`` and it'll create the json file in a default path ``<YourModuleName>/data/defaultSettings.json``
