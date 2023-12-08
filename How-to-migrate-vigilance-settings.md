@@ -17,3 +17,10 @@ i'm going to assume you're smart enough to know how to open your vigilance modul
 * Do note that the last 2 params are not necessary but it is better to have them there otherwise it'll try to create a json file on every single one of your modules that uses vigilance
 * ! The ``"Doc"`` part is the module name that you want to convert the config from
 * Now that you've done all of the steps you can ``/ct load`` and it'll create the json file in a default path ``<YourModuleName>/data/defaultSettings.json``
+
+## Current Issues
+* This currently only supports a limited amount of config types from vigilance
+  * Switch, Text Input, Slider, Decimal Slider, Selector, Color Picker & Button
+* Although it might not seem like a big deal at the current state of this module you'd have to manually add the functions for each one of the buttons which might get annoying
+* Dosen't save default settings from vigilance instead it creates new ones not based off of your vigilance ones
+* Dosen't have a search bar
