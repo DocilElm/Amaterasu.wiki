@@ -2,6 +2,7 @@
 * do note that this is mostly for developers as a one-time do type of thing
 it isn't meant for the normal user since the defaultSettings.json is created by this
 which will let you just use that for other users
+* [Source code](https://github.com/DocilElm/Amaterasu/blob/main/Amaterasu/core/VigilanceSettings.js) Comments might be outdated but you can still understand what the function does
 
 ## How it works
 i'm going to assume you're smart enough to know how to open your vigilance module's ``index``
