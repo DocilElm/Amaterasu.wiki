@@ -16,6 +16,8 @@ i'm going to assume you're smart enough to know how to open your vigilance modul
 * The code ``convertToJSON(instance, moduleName, false, "Doc")``
 * Do note that the last 2 params are not necessary but it is better to have them there otherwise it'll try to create a json file on every single one of your modules that uses vigilance
 * ! The ``"Doc"`` part is the module name that you want to convert the config from
+* Do note that it uses this as your module name so if you have any ``/`` you'd have to add that into it
+* ![image](https://github.com/DocilElm/Amaterasu/assets/65479309/3e218617-cb88-4ff3-b249-e9f14de7dec9)
 * Now that you've done all of the steps you can ``/ct load`` and it'll create the json file in a default path ``<YourModuleName>/data/defaultSettings.json``
 
 ## Current Issues
