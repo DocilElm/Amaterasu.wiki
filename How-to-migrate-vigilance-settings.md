@@ -25,4 +25,4 @@ i'm going to assume you're smart enough to know how to open your vigilance modul
   * Switch, Text Input, Slider, Decimal Slider, Selector, Color Picker & Button
 * Although it might not seem like a big deal at the current state of this module you'd have to manually add the functions for each one of the buttons which might get annoying
 * Dosen't save default settings from vigilance instead it creates new ones not based off of your vigilance ones
-* Dosen't have a search bar
+* ~Dosen't have a search bar~
