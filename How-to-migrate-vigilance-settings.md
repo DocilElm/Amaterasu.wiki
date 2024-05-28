@@ -1,6 +1,9 @@
 # How to migrate vigilance settings
 * [Source code](https://github.com/DocilElm/Amaterasu/blob/main/core/VigilanceSettings.js)
 
+> [!WARNING]
+> The `imports` do not go to the correct path if a different `configPath` was set.<br> Please make sure that this is correct if you're experiencing issues.
+
 ## How it works
 i'm going to assume you're smart enough to know how to open your vigilance module's ``index``
 * Once inside the ``index`` in line 1 you're going to add the following code
