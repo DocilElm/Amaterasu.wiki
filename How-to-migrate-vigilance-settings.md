@@ -4,6 +4,9 @@
 > [!WARNING]
 > The `imports` do not go to the correct path if a different `configPath` was set.<br> Please make sure that this is correct if you're experiencing issues.
 
+> [!NOTE]
+> THIS HAS TO BE INSIDE THE VIGILANCE MODULE `index.js` NOT YOUR MODULE'S `index.js`
+
 ## How it works
 i'm going to assume you're smart enough to know how to open your vigilance module's ``index``
 * Once inside the ``index`` in line 1 you're going to add the following code
